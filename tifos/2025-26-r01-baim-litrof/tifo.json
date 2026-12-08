@@ -61,7 +61,185 @@
     "entrance": "44",
     "note": "Entrance 44 is a landmark for the measured figure, not the capo platform. The bottom edge is held by the front rows of blocks 315–316."
    },
-   "rigging": "Hoisted on ropes from the roof edge (lines visible from 1:23); the bottom edge is held by hand in the front rows.",
+   "rigging": "Hung under a cable strung across above the front of the stand: 23.2–25.3 m up, sagging in the middle, in a vertical plane (x = 60.95 + 0.06 z). From the cable ten lines run back and down at about 45° into the upper tier behind the figure (x 73–75), a net across the stand behind it; two guys hold its west end, one straight down to the walkway by entrance 43, one back and down into block 313. The bottom edge is held by hand in the front rows. Measured (ropes) from two photos of the display solved from the pitch markings: the club's, head-on (0.7 px), and a fan's from the upper west stand (0.4 px). The cable points and the three western lines and both guys are triangulated from the two (the rays meet within 0.05–0.24 m); the six eastern lines are seen head-on only and take the western lines' measured lean, their tops on the cable's plane. Where the lines meet the stand is where they run into the treads, at hand height: the footage loses them against the crowd. A lattice mast stands behind the cable in the club's photo; the cable has no peak there, so it doesn't carry it, and it isn't in the second photo: not drawn.",
+   "ropes": [
+    [
+     60.09,
+     24.24,
+     -18.9,
+     72.98,
+     9.57,
+     -20.29
+    ],
+    [
+     60.04,
+     23.78,
+     -15.16,
+     74.71,
+     10.05,
+     -15.41
+    ],
+    [
+     60.11,
+     23.38,
+     -11.19,
+     74.63,
+     9.63,
+     -11.08
+    ],
+    [
+     59.61,
+     24.74,
+     -22.86,
+     73.74,
+     10.4,
+     -21.89
+    ],
+    [
+     60.74,
+     23.28,
+     -3.44,
+     74.37,
+     9.15,
+     -2.41
+    ],
+    [
+     60.98,
+     23.21,
+     0.49,
+     74.52,
+     9.15,
+     1.33
+    ],
+    [
+     61.22,
+     23.39,
+     4.45,
+     74.96,
+     9.44,
+     4.3
+    ],
+    [
+     61.44,
+     23.63,
+     8.26,
+     74.7,
+     9.6,
+     9.66
+    ],
+    [
+     61.68,
+     23.81,
+     12.12,
+     74.83,
+     10.05,
+     12.84
+    ],
+    [
+     61.95,
+     24.42,
+     16.59,
+     74.56,
+     10.5,
+     19.54
+    ],
+    [
+     59.17,
+     25.32,
+     -26.74,
+     59.66,
+     0.3,
+     -26.83
+    ],
+    [
+     59.61,
+     24.74,
+     -22.86,
+     72.21,
+     10.49,
+     -31.32
+    ],
+    [
+     59.17,
+     25.32,
+     -26.74,
+     59.61,
+     24.74,
+     -22.86
+    ],
+    [
+     59.61,
+     24.74,
+     -22.86,
+     60.09,
+     24.24,
+     -18.9
+    ],
+    [
+     60.09,
+     24.24,
+     -18.9,
+     60.04,
+     23.78,
+     -15.16
+    ],
+    [
+     60.04,
+     23.78,
+     -15.16,
+     60.11,
+     23.38,
+     -11.19
+    ],
+    [
+     60.11,
+     23.38,
+     -11.19,
+     60.74,
+     23.28,
+     -3.44
+    ],
+    [
+     60.74,
+     23.28,
+     -3.44,
+     60.98,
+     23.21,
+     0.49
+    ],
+    [
+     60.98,
+     23.21,
+     0.49,
+     61.22,
+     23.39,
+     4.45
+    ],
+    [
+     61.22,
+     23.39,
+     4.45,
+     61.44,
+     23.63,
+     8.26
+    ],
+    [
+     61.44,
+     23.63,
+     8.26,
+     61.68,
+     23.81,
+     12.12
+    ],
+    [
+     61.68,
+     23.81,
+     12.12,
+     61.95,
+     24.42,
+     16.59
+    ]
+   ],
    "size": {
     "widthM": 39.5,
     "drapedLengthM": 45.3,
@@ -116,9 +294,11 @@
   },
   {
    "id": "banner-baim",
-   "kind": "frontBanner",
+   "kind": "manuela",
    "text": "באים",
-   "description": "Dark banner, red outlined letters, Hapoel crest at its east end.",
+   "slogan": "באים לטרוף!",
+   "with": "figure",
+   "description": "East half of the manuela: dark cloth, red letters outlined in white, the Hapoel crest at its east end. Hung over the supporter fence along the front of blocks 215–216, its top edge held up by the front rows.",
    "span": {
     "fromEntrance": "45",
     "toEntrance": "46"
@@ -127,13 +307,20 @@
     "dark",
     "red"
    ],
-   "status": "observed"
+   "status": "observed",
+   "covers": [
+    "north-100-anti",
+    "north-ussishkin"
+   ],
+   "note": "Manuela: the slogan cloth along the front of the stand that goes with the picture (the figure between the two halves), read across both: באים … לטרוף!. In the club's photo of the display it runs the whole front of Gate 4–5, split either side of the figure's foot. covers (derived): the cloth runs 21.0–40.1 m along gate45-front-fence; north-100-anti and north-ussishkin hang wholly behind it, so they are down while it is up. north-long-wordmark (42% behind it) and north-yaldei-hasatan (12%) stay up; the manuela hangs in front of their covered part."
   },
   {
    "id": "banner-litrof",
-   "kind": "frontBanner",
+   "kind": "manuela",
    "text": "לטרוף!",
-   "description": "Dark banner, red outlined letters, a winged-devil emblem at its west end.",
+   "slogan": "באים לטרוף!",
+   "with": "figure",
+   "description": "West half of the manuela: dark cloth, red letters outlined in white, a winged-devil emblem at its west end. Hung down the front of the raised first row (row 7) of blocks 312–313, its top edge held up by the fans there.",
    "span": {
     "fromEntrance": "42",
     "toEntrance": "43"
@@ -142,7 +329,8 @@
     "dark",
     "red"
    ],
-   "status": "observed"
+   "status": "observed",
+   "note": "Manuela: the slogan cloth along the front of the stand that goes with the picture (the figure between the two halves), read across both: באים … לטרוף!. In the club's photo of the display it runs the whole front of Gate 4–5, split either side of the figure's foot."
   }
  ],
  "notOurs": [
@@ -556,8 +744,7 @@
       272,
       306
      ]
-    ],
-    "planeD": 60.4
+    ]
    },
    {
     "element": "banner-baim",
@@ -586,7 +773,6 @@
       306
      ]
     ],
-    "planeD": 60.4,
     "inpaint": [
      [
       [
@@ -629,7 +815,7 @@
     ]
    }
   ],
-  "occludersNote": "Front banners hang in a plane held up by the front rows, in front of the row 1 fans (planeD 60.4). Triangulating the letters of ליטרוף in t0182 + t0133 gives x 61.0-62.3, but t0182's camera carries a ~1 m bias along its view (front-banner epipolar error grows to 43 px at the right edge), and behind row 1 (x 60.8) is physically impossible for a banner the front rows hold up. The north goal's right post and net stand in front of the left end of באים: repaired like the figure.",
+  "occludersNote": "The two manuela halves hang on the front edge of the stand (extract_banner.py front_edge): באים over the supporter fence in front of blocks 215–216 (x 58.8–59.2), לטרוף! down the front of row 7 of blocks 312–313 (x 59.0–62.5, following the curved front), meeting the fence in front of block 214 at its east end. This agrees with triangulating the letters of לטרוף! in t0182 + t0133 (x 61.0–62.3, with t0182's ~1 m bias along its view): the earlier flat plane at x 60.4 was chosen because behind row 1 (x 60.8) looked impossible, but row 1 is in blocks 215–216; in front of 312–313 the first row is row 7, at x 61–62.5. The north goal's right post and net stand in front of the left end of באים: repaired like the figure.",
   "minVoteShare": 0.3,
   "openIssues": [
    "North stand geometry: top rows project 1.3 m (west end) to 3.3 m (east end) above the real crowd line in frame t0182; ad boards align with no tilt, so it is the stand (height or depth), not camera roll. Needs a two-view fit — shot 2 (128–139 s) is a second camera, high on the west side.",
